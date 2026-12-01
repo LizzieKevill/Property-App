@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-25T00:40:34.704Z",
-  "lastSearchAt": "2026-11-25T00:40:34.704Z",
-  "searchStatus": "Search completed: 238 results, 7 listing pages checked, 0 matches, 0 new houses. 299 awaiting a later check.",
+  "updatedAt": "2026-12-01T06:49:58.012Z",
+  "lastSearchAt": "2026-12-01T06:49:58.012Z",
+  "searchStatus": "Search completed: 240 results, 26 listing pages checked, 0 matches, 0 new houses. 284 awaiting a later check.",
   "properties": [
     {
       "id": "real-hafodty",
@@ -164,7 +164,7 @@
         }
       ],
       "photosSourceUrl": "https://www.onthemarket.com/details/19731924/",
-      "photosChecked": "2026-11-25T00:40:43.052Z",
+      "photosChecked": "2026-12-01T06:50:04.164Z",
       "postcode": "SY10 0DE",
       "address": "",
       "links": [
@@ -367,7 +367,7 @@
         },
         {
           "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-38-1024x1024.jpg",
-          "caption": "House exterior, garden"
+          "caption": "Detached house exterior, garden"
         },
         {
           "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-39-1024x1024.jpg",
@@ -387,7 +387,7 @@
         }
       ],
       "photosSourceUrl": "https://www.onthemarket.com/details/17490284/",
-      "photosChecked": "2026-11-25T00:40:43.052Z",
+      "photosChecked": "2026-12-01T06:50:04.164Z",
       "postcode": "SY23 3ND",
       "address": "",
       "links": [
@@ -492,7 +492,7 @@
         }
       ],
       "photosSourceUrl": "https://www.onthemarket.com/details/20404516/",
-      "photosChecked": "2026-11-25T00:40:43.052Z",
+      "photosChecked": "2026-12-01T06:50:04.164Z",
       "postcode": "SY12 0ND",
       "address": "",
       "links": [
@@ -884,7 +884,7 @@
         }
       ],
       "photosSourceUrl": "https://www.landsale.co.uk/properties/147973",
-      "photosChecked": "2026-11-25T00:40:43.052Z",
+      "photosChecked": "2026-12-01T06:50:04.164Z",
       "postcode": "",
       "address": "",
       "links": [
@@ -1082,7 +1082,7 @@
         }
       ],
       "photosSourceUrl": "https://www.landsale.co.uk/properties/152567",
-      "photosChecked": "2026-11-24T15:50:38.919Z"
+      "photosChecked": "2026-12-01T06:50:04.164Z"
     },
     {
       "id": "search-e0a57bc18254eaac",
@@ -1288,7 +1288,7 @@
         }
       ],
       "photosSourceUrl": "https://www.landsale.co.uk/properties/135327",
-      "photosChecked": "2026-11-24T15:50:38.919Z"
+      "photosChecked": "2026-12-01T06:50:04.164Z"
     },
     {
       "id": "search-445ae15a13de8a07",
@@ -1499,84 +1499,88 @@
       "summary": "Price, land and bedroom details checked against the original listing.",
       "photos": [
         {
-          "url": "https://img.landsale.co.uk/images/properties/af3fb38e73023600dfde682b9bee37e6.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/e03e24da1c6b3076dd3ab4becf944969.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/ec402c1b4ac8e6edd53294a3a6f8d637.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/321d914a1ba05e0adf586e72aef034b3.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/75e9f219715a50a6b0c6c8c47a3f4799.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/e553d561218c6c7ecf3f158c33400dcc.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/fe9a3ffd6c8a405a588ef96dc0c09360.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/0861ee75b23e461e71abcea62918d811.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/9f466980497f061e5682a9667a677645.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/8e56e0399c516cfa50aa3d1be22df757.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/280d75d1aaf7c1d50264d1fc00a4c1d8.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/bebe2dbc1b421bbc9145b4553cb6ebcf.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/abb82ef1388fd691f4ab7e93ec0c184a.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/f251afd9d3d7fc1f3dc8becb7e23ba5b.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/7a65c7e7204e145f9f6bc82014ee6cb0.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/b98f52ff97c34047f94172b8c8f3c989.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/48fdde02a408e52f1b0cca8a0160b20a.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/6a832ca9c4ae4a7992a0dd4a699e7aef.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/0ff2b81b43a5511e853c61774b6671f4.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/54b1b78ad70a5dd58fefe827709c1324.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/f1ec058922af3886c823f3a9002cb764.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/1e10e11069c62c9e21ed872dd63f504d.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/56cff3ea711910682c4b781e75b1aad2.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/33480e5a2724a37887ec8bb4b61f1296.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/95a0c9d3aeb45ced9d6f9a566122aba6.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/2debce4b7c4004985b003861ee4c7d8d.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/3c4a904084cfd9043ea3c61f60172d3a.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/c9d09c1e5ddc05d62fb8c818091cfcd1.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/1d853b6422cbe43e94781967f18fdab8.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/03778b60ececa935bb5a5478ad473beb.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/a9ba37f0e7d1f3e9a295b72d2bb6d478.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/d0217d09fc8d9416d89c3d0e079cab59.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/c4b4736b23eb057a35715d3e02cc582b.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/a7b88aff0bace69df0011f763826bbd9.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/61a28f1403a482f781a38d7fcb583df6.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/a47b3d3f7e08fa10db02151ba7200139.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/bc216a9c5665e9ba595d5c8ad6a30588.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/99d288fb8c7c13e0efd03c37fea8277a.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/22c2153dabf4380eaafa755286b609e2.png",
           "caption": ""
         }
       ],
       "photosSourceUrl": "https://www.landsale.co.uk/properties/149835",
-      "photosChecked": "2026-11-25T00:40:43.052Z"
+      "photosChecked": "2026-12-01T06:50:04.164Z"
     },
     {
       "id": "search-ef02da6d2950294d",
@@ -1625,192 +1629,196 @@
       "summary": "Price, land and bedroom details checked against the original listing.",
       "photos": [
         {
-          "url": "https://img.landsale.co.uk/images/properties/1c2de324b59f7995bbd84ee61bb1e737.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/8b60ae45ca3e7fde2d7383e2f6d367eb.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/44c1755c96614f2b1d7fef01416b77c5.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/7cf9c517a387483512d8599ed05689bf.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/d2e31d6433c4a1ab5ee53806f2c7bf63.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/fd35609f898cf191f16379b6672bea19.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/d059224e65f5e624b8bed9c3b107b94d.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/e8cee72f4b917edc5dab5b4a13e0bab6.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/8b0654c39dfb26454975f5827afc70da.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/9b17902fe018e5b3159ab84c17fe7deb.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/d7be663a6a6660e891e22b20edc0455e.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/b43d5cd0ac09feee3e2162b179b57ae2.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/966beed6f3e7fb624057415eb2814e7d.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/9d997ced17a7c5d19e81ac9451052d08.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/5a201381eb7c3ade89157b9109ef6bf2.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/8b154e59c669bf75846faa163034a090.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/1626e72544c099b657eb63b041abd9f6.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/0ff54e5cfa2fc50c3886da21786603f3.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/de99ee8097c94f42f46181456df5dd45.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/e101c3da00637216844695b419573df7.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/fb5e65dfb1c91b70a0e2447d8bd47ae6.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/1dad8e0c7882fc2ffda3dc55115f3bfa.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/3c6dcc1018e7be6ab43a1185d7fe601f.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/71b6e042c94117155b0d502195de1070.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/9b0f7fb31987970364cd87665540dfab.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/8ddd195cb47b7a5d85e8692836e3113f.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/b57246df1947770b4059bf4e899a604c.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/033eac8685e9b75037bd98824e46f7a5.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/91127a84fa9107dcbcd2a3b2c1dec7fd.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/8343e8b486196581b3d6947240bdf4a8.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/84246cf9c356714f5ea58bdeea972ce5.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/b642f8cfa32c6d2be845f3c6f8ff62b4.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/20b1c6852e114d631146264af0d72d58.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/86ce8e8f83aac6172e05f72d6b6169f3.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/cacfadb13ad4760309f70583c717ebe1.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/5605888817cde60d3c25115b0c028b28.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/437f4b2b8e44adccd9a26a1150f47295.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/b0a2f52ccb086a05fd77d70b45e44913.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/58a4bcda398e19456291e68a51c8e8a5.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/0953fb130ceb55f256011f671d5a32a0.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/fa7c0a7f2167b73e8ae0d7169595feaa.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/087beaa6270f13215936b1454257025a.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/25442679a557631cf03296b7a91d6940.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/85dfc2752fb533e9beda19b9827344b1.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/51deae6691237d792f08aa90a3a015f9.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/5a0cfcbbbde732487b29fcfdbe0fa630.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/dce43fe86c5093c9f9799c70ddd6d921.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/9f2b211d9f502e2f5043d95fd0fe2502.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/47c95683c78c6c6de9890af644a117cb.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/7463362421e3d2baddddb6e5779bfe8b.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/38efe0da5817c5c86098ab6666b6d6db.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/c9808d1913ed8abed2656ef067f5ffa3.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/39cd44dfbada56e84415cc271ea7394c.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/a08f9d55cb4cd6c5c8abba3c0dd45f8b.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/cf2f69e20f03e1e0c64396040c26a38f.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/bb92152d80cabcc7fb7d88f517367ddb.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/3e27dddd00ece5c7156f8d48863fdaf6.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/20e7a5d808d149aa70f92bf3f18a7baa.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/4f9448ac0df6b5c236031c075dc83235.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/edf6c704b9a4585a580b2b6703c94e1b.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/fe50a394c01fbaaaec664c7bbcb2ea86.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/a9a94fcdab540ab797a60e3357ab6fea.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/6460451ce1851e6d1a8d8c8b29c26632.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/966c589c1f07f4887b044bbd042a2e85.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/d417fda803b2a8f08aaf4faa53a416dc.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/cec9a1cf0d5c67122b1c022562ddc529.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/576103a44b00c5f4c93757ba7e329111.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/9213774bbf3ee804d78a76f15975af37.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/c42a83829275ccd6e8fefdbb707095d2.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/2aa75b0d816316bf78fbc1d1ca70de8f.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/97eb2ab46283b87d2cc3964a0d7fe6a5.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/38a5477db38c8cd87920ac3c02c94080.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/4faf3d6f446871d74d67ebe8fc9c6121.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/f6f736a4040c8941a22b1e69c6e89215.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/d2a3f8a4eb40f22e61019d9d233ac8ea.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/756b0aac692c900bf8551fd03c5f6b16.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/2934d84753dddad0b3fe56ddf9d8c916.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/470958678ab6dbe9158aac79585757c3.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/d84e0252af6ae5542b1ce34e2c278612.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/40e8cfca63f58618d9663f922badc968.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/d992b1375ecf95d43f173f9aa04c599d.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/848456764738e8d31d0760e640fb6aa9.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/22778acb04de4385d3ad62d4d370c4a1.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/109bcddbca45ea6a3c34909fe19330cf.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/7de51971df6b14b6e2b94c245ad19b51.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/6fc55092df43906c07c8c990a610f5e9.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/3c7e29de96061f313394d113d06986df.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/88e8951a0657234f3e14f131745172fe.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/b71a3890ac34a642c10cd2490c765f98.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/a0641503b278b1845ae1dd2539520efc.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/836777a2e4a726e272ea8dce106f706b.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/b7fa90fdc082785dfe165694e9d5e7f5.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/a7303a1434bfe2aadaf12f84b4721511.png",
           "caption": ""
         }
       ],
       "photosSourceUrl": "https://www.landsale.co.uk/properties/111767",
-      "photosChecked": "2026-11-24T04:45:30.537Z"
+      "photosChecked": "2026-12-01T06:50:04.164Z"
     },
     {
       "id": "search-84c4169e049d10e4",
@@ -2060,232 +2068,236 @@
       "summary": "Price, land and bedroom details checked against the original listing.",
       "photos": [
         {
-          "url": "https://img.landsale.co.uk/images/properties/9993fab9e7615e011eeb521d85b9c45e.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/5582f09e9fcb4cbea26f2a66fdcf7e3c.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/bea075e1a9030cec3275253a5e241f68.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/9eb90128a217a86ef6d9cc8906211344.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/67c4d27400e2aaeae58073d638f38f57.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/1170cae404ed6cbbbaf813ed93f967f3.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/20362dad66b2f644b7028623acb098f3.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/36881624b78ee7240754538514b63173.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/8b51436d2deb3211c4057e69f18900b9.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/ead3c572060b901f9f6ec91bafbdd0b6.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/35f21b78b8139f31e142e1489b94a05d.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/833f6f42263aa63302a297a832606f96.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/ef67cd01a583c42844d1d9a4e8a46983.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/827c0eadd393e5fd1512d189af9b7f8f.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/9afbe0dd05b0a44e34c74f88bcc3ebd3.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/3cef521a2f7d1374daa02460538c27ca.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/0bf0f4b01aa0540e9a454e5e5fe735f9.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/1cc1fe8e5bfcd7653366e4ac98a08783.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/da6212fca398b5f5927c61303b31c913.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/367f4b43d763b40df4d4a75a9979a6e8.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/49044cda83a12bc9a51b28bb6514bd27.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/469cf3f62f6d2a061a38a18eea401460.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/b76acf087183a30cfec388b99fa5d7c6.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/5abb2d6c1cb6a9cc96154cd78855e033.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/3563cb7c6e11fd6a361d2faa0e85dc43.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/94728002dae7df74ef167ffe0b9269a4.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/ef7081afa11508df9eab53bdaf26d38d.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/d86bfeb2305b6bde1c05f2dd43c8416a.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/166eededa043a0e0b3c31c9eb062fd1f.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/b0e6ecc88f870d55c2a2326fac2b53b5.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/4dc93e27db515af58010e0dae3f04749.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/bdbfbd802f67f4a21ed753b4832505ca.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/9fe979a5d383331782bb77162b056ceb.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/a7c267eb6d14d74fb710800c7dcd0635.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/f56d7b0385f83f1d0eb9a82b857f830d.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/db1a624f3faa3cae0e1bff6ea57d5525.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/0879a9358cda5c029539e1d40d8aaa58.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/5f40ad93d0141dd640d7caa5ade3317c.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/b66ffff9261e1896aec6a508447a3f3e.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/ef0f37e8551a8863036959ee9288e399.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/d65bf040b47a83acb8bfcd3b90916053.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/2904a2c2ab9f6c902e537d2cc30e6ebd.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/2bd488898327fdba2548413715bacd92.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/c09f4828954a5dbb82a1134ddf5d2ba9.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/fd598d78958e9d0ee29d3812c6d1c728.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/65cffcb88a720295ba5c590c45577fb7.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/ca14a8e2c25a7dbe936d9c63447c5f67.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/3300c84e09f28056be50b85740693717.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/4a63be0ddb37303866439c82b9324311.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/cc68524b25f7823dd9d1a4147d067dd8.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/669520a28f640e8700780785e84086f8.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/7fde3d551b610daa3a5c03ca73dc4c7a.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/b100c080ab477b1a47aace27db95315d.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/dbf3ef82dd1ab015c9d4484a98e30c2c.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/5c7ffea310e9aa44f60833d61fc00434.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/d1a290b165dae440fa0fe488a459281a.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/c6502eb486263f4ab917776a28a2bda4.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/d5660200b78143b5d58cb424f6237a9d.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/1fbbd368cee220110461e1ec66ba7eed.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/f7522a11f834aff431354f39f2339d99.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/ac28600a2355676034d632046c8dcf50.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/25f88bbbf1a0b8890c2c9e580a4b2686.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/2e5c3321f1ee034d4240b06e2d561700.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/9177f819b2d8d5bf0bf4d8fc711c3bee.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/ce1638d7a02d141a28a811d5004b2849.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/a8a615b0ba50e59f259e9d42d3d5067f.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/c7c905d2c47f8c5ce551ac990ceccedc.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/3220d1bf9ee0d41258a08870866e5296.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/3c40d2fc35853c8756b97b5953982cf6.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/34caa72ecc4f70ca00ba4c278af1cb52.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/bc99b3d7ffaccc19b1224e31a7805717.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/8276e2e07084ec41b9987c7395023d58.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/d86439259740fe9edebc51b51a35a134.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/f7d0de01367f45f9e78c12cb5f7130f2.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/3be4c537caefc6de46cd1525bd88d386.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/896dc080c6970008d9b728905827844d.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/35c5fd2ce6e3086d0f3a18d01e3803fc.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/7e26a5914b2a3422ba15dea856cdefca.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/796c62569c6256eba8a7aa09f760d3ce.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/031f51fa63f0ce2279ee631e47665ad3.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/ba099e949e6401ca50587ad0bf7de373.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/a47fb481b7bd2747d81ee9105168ed44.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/f7435b808fe464708182e98f8a4c6bef.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/002e6aafbb7d2650f79134747b26beea.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/582b81c4c3a34530f2b0c6c9b0ffc60e.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/fa32f23d299964a3769c288fbeaf10d8.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/930b5a5aa051324b736f63c7440b46c0.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/b05bf29d344f81e04ae56455195c867f.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/ebdb8a35cdd260bd4a1ba8c13546e19c.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/d0d471a27d5147d1a15b65d90ce32ef6.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/f062e2e541dc8a6f3ff0090f0eceedc9.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/7f25f49f1c8cbda0927ceb64799fd256.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/2c2ba31f9d7abf4c759e7e2a9e62085b.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/ecfd0954bd5ba24866dc7b232d28e1e1.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/c53f02e9fff4403bffd63d542c5ef9d2.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/c14b8d26530d35a423f0028b6606b233.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/8cea0cbe84d06c1ed27120499cea255a.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/440c10cc16fd1bfe201ab3bfc382a567.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/8068444e4bae04a6f25b82062f7d66e9.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/a743221bfc6490afce4d254f9b35bdd8.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/01fe7aa42b231773e9f849415ad5a7db.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/38ee26d80d73fa199274e98bba9d09a5.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/13f38bb737ee68559c49ac81a69928ec.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/4c3a72dbf397588337491295d5766404.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/b54c77e933facd9da1e55c2f87c76d89.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/e315aa8a6ec6215a21eacfb973dcaeb8.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/b8876d8df437fe15929515808a441f08.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/f4d05b5ffe1a805b82a2bbed39b0e99b.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/683d75c1c031c429e2bd69c5c206987f.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/da30676e1e2b0b0bfc3b045e3fad7aa1.jpeg",
           "caption": ""
         },
         {
-          "url": "https://img.landsale.co.uk/images/properties/4cc4c978488f5ab95891c0abb1e4d5aa.jpeg",
+          "url": "https://img.landsale.co.uk/images/properties/cef657f4dd8885fbc25bc937880af568.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/9d3f5a7a50be3bfbe3daa615dd603a91.png",
           "caption": ""
         }
       ],
       "photosSourceUrl": "https://www.landsale.co.uk/properties/114472",
-      "photosChecked": "2026-11-25T00:40:43.052Z"
+      "photosChecked": "2026-12-01T06:50:04.164Z"
     },
     {
       "id": "search-174aec06a1880517",
@@ -2527,7 +2539,7 @@
         }
       ],
       "photosSourceUrl": "https://www.landsale.co.uk/properties/160402",
-      "photosChecked": "2026-11-24T15:50:29.916Z"
+      "photosChecked": "2026-12-01T06:50:04.164Z"
     }
   ],
   "searchOffsets": {
@@ -2555,213 +2567,21 @@
     "site:landsale.co.uk Powys land detached \"for sale\"": 6,
     "site:landsale.co.uk Ceredigion land detached \"for sale\"": 6,
     "site:landsale.co.uk Mid Wales land detached \"for sale\"": 6,
-    "site:rightmove.co.uk Shropshire smallholding \"for sale\"": 0,
-    "site:rightmove.co.uk Powys smallholding \"for sale\"": 1,
-    "site:rightmove.co.uk Ceredigion smallholding \"for sale\"": 2,
-    "site:rightmove.co.uk Mid Wales smallholding \"for sale\"": 2,
-    "site:onthemarket.com Shropshire smallholding \"for sale\"": 1,
-    "site:onthemarket.com Powys smallholding \"for sale\"": 0,
-    "site:onthemarket.com Ceredigion smallholding \"for sale\"": 1,
-    "site:onthemarket.com Mid Wales smallholding \"for sale\"": 1,
-    "site:landsale.co.uk Shropshire smallholding \"for sale\"": 5,
-    "site:landsale.co.uk Powys smallholding \"for sale\"": 5,
-    "site:landsale.co.uk Ceredigion smallholding \"for sale\"": 5,
-    "site:landsale.co.uk Mid Wales smallholding \"for sale\"": 5
+    "site:rightmove.co.uk Shropshire smallholding \"for sale\"": 1,
+    "site:rightmove.co.uk Powys smallholding \"for sale\"": 2,
+    "site:rightmove.co.uk Ceredigion smallholding \"for sale\"": 3,
+    "site:rightmove.co.uk Mid Wales smallholding \"for sale\"": 3,
+    "site:onthemarket.com Shropshire smallholding \"for sale\"": 2,
+    "site:onthemarket.com Powys smallholding \"for sale\"": 1,
+    "site:onthemarket.com Ceredigion smallholding \"for sale\"": 2,
+    "site:onthemarket.com Mid Wales smallholding \"for sale\"": 2,
+    "site:landsale.co.uk Shropshire smallholding \"for sale\"": 6,
+    "site:landsale.co.uk Powys smallholding \"for sale\"": 6,
+    "site:landsale.co.uk Ceredigion smallholding \"for sale\"": 6,
+    "site:landsale.co.uk Mid Wales smallholding \"for sale\"": 6
   },
-  "searchCycle": 164,
+  "searchCycle": 165,
   "discoveryQueue": [
-    {
-      "url": "https://www.rightmove.co.uk/properties/88480473",
-      "title": "3 bedroom smallholding for sale in Llansawel, Llandeilo, SA19"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/88434735",
-      "title": "Check out this 3 bedroom smallholding for sale on Rightmove"
-    },
-    {
-      "url": "https://www.onthemarket.com/details/17110611/",
-      "title": "St. Clears, Carmarthen Smallholding for sale - £340000"
-    },
-    {
-      "url": "https://www.onthemarket.com/details/19379785/",
-      "title": "Ystumtuen, Aberystwyth 3 bed property with land for sale - £325,000"
-    },
-    {
-      "url": "https://www.onthemarket.com/details/18852156/",
-      "title": "Carmarthen SA33 4 bed property with land for sale - £600,000"
-    },
-    {
-      "url": "https://www.onthemarket.com/details/17323993/",
-      "title": "Ffosyceilog Road, Llannon, Llanelli... Smallholding - £250,000"
-    },
-    {
-      "url": "https://www.onthemarket.com/details/20768335/",
-      "title": "Waddicombe, Dulverton, Devon, TA22 5 bed detached house for sale - £895,000"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/77216",
-      "title": "6 Acre Smallholding for Sale in Llangrannog, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/132848",
-      "title": "8.5 Acre Smallholding for Sale in Mechell, Isle of Anglesey | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/164980814",
-      "title": "9 bedroom smallholding for sale in Mynachlogddu, Clynderwen, SA66"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/161965586",
-      "title": "3 bedroom house for sale in Maesymeillion, Llandysul, SA44"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/70501953",
-      "title": "Check out this Plot for sale on Rightmove"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/167530565",
-      "title": "3 bedroom detached house for sale in Celaeron Equestrian Centre & Caravan Site, Neuaddlwyn, Ceredigon., SA48"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/88760869",
-      "title": "Commercial property for sale in Cambrian Street, Aberystwyth, SY23"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/113150",
-      "title": "2.5 Acre Cottage for Sale in Llansantffraid, Powys | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/160086578",
-      "title": "5 bedroom house for sale in Ffosyffin, Aberaeron, SA46"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/111032",
-      "title": "8.2 Acre Country Home for Sale in Pontesbury, Shropshire | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/160864280",
-      "title": "Land for sale in Taliesin, Machynlleth, Ceredigion, SY20"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/87493776",
-      "title": "Farm land for sale in Trefeglwys, Caersws, Powys, SY17"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/170680475",
-      "title": "Check out this 4 bedroom smallholding for sale on Rightmove"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/169664171",
-      "title": "3 bedroom semi-detached house for sale in Llanon, Ceredigion, SY23"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/83597613",
-      "title": "2 bedroom smallholding for sale in Neuaddlwyd, Ciliau Aeron, Aberaeron, SA48"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/157816769",
-      "title": "4 bedroom smallholding for sale in Cwrtnewydd, Llanybydder, SA40"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/140504324",
-      "title": "Property for sale in Whittington, Oswestry, Shropshire, SY11"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/94885065",
-      "title": "Barn for sale in Cil Haul, Talerddig, Llanbrynmair, Powys, SY19"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/123038",
-      "title": "67.5 Acre Farm for Sale in Lledrod, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/92537",
-      "title": "6.8 Acre Smallholding for Sale in Llandysul, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/117344",
-      "title": "0.33 Acres of Residential Land for Sale in Newcastle on Clun, Shropshire | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/152516",
-      "title": "12 Acre House with Land for Sale in Spaxton, Somerset | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/111996",
-      "title": "1.25 Acre Country Home for Sale in Llandyssil, Powys | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/164480813",
-      "title": "6 bedroom detached house for sale in Westwinds, St. Andrews Road, Dinas Powys, South Glamorgan, Vale Of Glamorgan, CF64 4HB, CF64"
-    },
-    {
-      "url": "https://www.onthemarket.com/details/17470993/",
-      "title": "Llanarth, Ceredigion, SA47 5 bed property with land for sale - £550,000"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/155902",
-      "title": "58.32 Acres of Grazing Land for Sale in Bettws-y-Crwyn, Shropshire | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/131342",
-      "title": "357 Acres of Farmland for Sale in Badger, Shropshire | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/84426",
-      "title": "6.07 Acres of Agricultural Land for Sale in Ford, Shropshire | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/124195",
-      "title": "2.81 Acres of Grazing Land for Sale in Weston-under-Redcastle, Shropshire | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/155911",
-      "title": "162.83 Acre Farm for Sale in Bettws-y-Crwyn, Shropshire | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/98792",
-      "title": "2.42 acres of Residential Land for Sale in Astley, Shropshire | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/159521",
-      "title": "98.72 Acre Farm for Sale in Banwy, Powys | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/118116",
-      "title": "99 Acres of Vacant Land for Sale in Cray, Powys | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/91266",
-      "title": "1.78 Acres of Residential Land for Sale in Llangynog, Powys | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/111132",
-      "title": "10.75 Acres of Agricultural Land for Sale in Ystradfellte, Powys | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/147358",
-      "title": "22.4 Acres of Farmland for Sale in Llandysiliogogo, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/149543",
-      "title": "9.5 Acre Smallholding for Sale in Llandysul, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/84809",
-      "title": "77.4 Acres of Farmland for Sale in Llandysiliogogo, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/140020",
-      "title": "37 Acre Smallholding for Sale in Llanllwchaiarn, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/154044",
-      "title": "48.69 Acres of Farmland for Sale in Troedyraur, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/151446710",
-      "title": "Smallholding for sale in Lingen, Bucknell, Herefordshire, SY7"
-    },
     {
       "url": "https://www.rightmove.co.uk/properties/173867120",
       "title": "Check out this 4 bedroom smallholding for sale on Rightmove"
@@ -3765,19 +3585,154 @@
     {
       "url": "https://www.landsale.co.uk/properties/117023",
       "title": "1 Acre Cottage for Sale in Llangurig, Powys | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/168100316",
+      "title": "Land for sale in Brook House Farm, Nind, Minsterley, SY5"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/94607667",
+      "title": "Check out this 4 bedroom house for sale on Rightmove"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/150875486",
+      "title": "4 bedroom smallholding for sale in Llanafan, Aberystwyth, SY23"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/168471473",
+      "title": "9 bedroom smallholding for sale in Mynachlogddu, Clynderwen, SA66"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/172815575",
+      "title": "3 bedroom smallholding for sale in Llangoedmor, Cardigan, SA43"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/170627552",
+      "title": "Check out this 4 bedroom smallholding for sale on Rightmove"
+    },
+    {
+      "url": "https://www.onthemarket.com/details/16930145/",
+      "title": "Rhydlewis 4 bed property with land for sale - £479,950"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/120752",
+      "title": "50 Acre Farm for Sale in Duhonw, Powys | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/134656",
+      "title": "12.3 Acre Smallholding for Sale in Henfynyw, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/132727",
+      "title": "3 Acre Smallholding for Sale in Llanilar, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/111767",
+      "title": "2.5 Acre Smallholding for Sale in Llanfihangel Ystrad, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/164980814",
+      "title": "9 bedroom smallholding for sale in Mynachlogddu, Clynderwen, SA66"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/161965586",
+      "title": "3 bedroom house for sale in Maesymeillion, Llandysul, SA44"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/167530565",
+      "title": "3 bedroom detached house for sale in Celaeron Equestrian Centre & Caravan Site, Neuaddlwyn, Ceredigon., SA48"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/70501953",
+      "title": "Check out this Plot for sale on Rightmove"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/88760869",
+      "title": "Commercial property for sale in Cambrian Street, Aberystwyth, SY23"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/160086578",
+      "title": "5 bedroom house for sale in Ffosyffin, Aberaeron, SA46"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/160864280",
+      "title": "Land for sale in Taliesin, Machynlleth, Ceredigion, SY20"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/113150",
+      "title": "2.5 Acre Cottage for Sale in Llansantffraid, Powys | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/87493776",
+      "title": "Farm land for sale in Trefeglwys, Caersws, Powys, SY17"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/170680475",
+      "title": "Check out this 4 bedroom smallholding for sale on Rightmove"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/169664171",
+      "title": "3 bedroom semi-detached house for sale in Llanon, Ceredigion, SY23"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/111032",
+      "title": "8.2 Acre Country Home for Sale in Pontesbury, Shropshire | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/83597613",
+      "title": "2 bedroom smallholding for sale in Neuaddlwyd, Ciliau Aeron, Aberaeron, SA48"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/140504324",
+      "title": "Property for sale in Whittington, Oswestry, Shropshire, SY11"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/157816769",
+      "title": "4 bedroom smallholding for sale in Cwrtnewydd, Llanybydder, SA40"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/94885065",
+      "title": "Barn for sale in Cil Haul, Talerddig, Llanbrynmair, Powys, SY19"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/92537",
+      "title": "6.8 Acre Smallholding for Sale in Llandysul, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/123038",
+      "title": "67.5 Acre Farm for Sale in Lledrod, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/117344",
+      "title": "0.33 Acres of Residential Land for Sale in Newcastle on Clun, Shropshire | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/111996",
+      "title": "1.25 Acre Country Home for Sale in Llandyssil, Powys | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/152516",
+      "title": "12 Acre House with Land for Sale in Spaxton, Somerset | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/151446710",
+      "title": "Smallholding for sale in Lingen, Bucknell, Herefordshire, SY7"
     }
   ],
   "searchReport": {
-    "resultsReturned": 238,
-    "candidateListings": 306,
-    "pagesChecked": 7,
-    "pagesUnavailable": 41,
+    "resultsReturned": 240,
+    "candidateListings": 310,
+    "pagesChecked": 26,
+    "pagesUnavailable": 22,
     "matchingListings": 0,
     "newProperties": 0,
-    "queued": 299,
+    "queued": 284,
     "rejected": {
-      "not available for sale": 6,
-      "above budget": 1
+      "not available for sale": 2,
+      "bedrooms missing or below minimum": 7,
+      "land missing or ambiguous": 2,
+      "above budget": 14,
+      "price missing": 1
     }
   }
 }
