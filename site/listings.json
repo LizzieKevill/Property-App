@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T04:24:22.539Z",
-  "lastSearchAt": "2026-12-02T04:24:22.539Z",
-  "searchStatus": "Search completed: 160 results, 24 listing pages checked, 3 matches, 1 new houses. 261 awaiting a later check.",
+  "updatedAt": "2026-12-03T04:57:16.015Z",
+  "lastSearchAt": "2026-12-03T04:57:16.015Z",
+  "searchStatus": "Search completed: 126 results, 16 listing pages checked, 0 matches, 0 new houses. 245 awaiting a later check.",
   "properties": [
     {
       "id": "real-hafodty",
@@ -164,7 +164,7 @@
         }
       ],
       "photosSourceUrl": "https://www.onthemarket.com/details/19731924/",
-      "photosChecked": "2026-12-01T06:50:04.164Z",
+      "photosChecked": "2026-12-03T04:57:24.027Z",
       "postcode": "SY10 0DE",
       "address": "",
       "links": [
@@ -230,155 +230,139 @@
           "caption": "Bathroom"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-4-1024x1024.jpg",
-          "caption": "Bathroom"
-        },
-        {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-5-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-4-1024x1024.jpg",
           "caption": "Kitchen"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-6-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-5-1024x1024.jpg",
           "caption": "Kitchen"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-7-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-6-1024x1024.jpg",
           "caption": "Dining room"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-8-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-7-1024x1024.jpg",
           "caption": "Kitchen"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-9-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-8-1024x1024.jpg",
           "caption": "Living room, fireplace"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-10-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-9-1024x1024.jpg",
           "caption": "Living room, fireplace"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-11-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-10-1024x1024.jpg",
           "caption": "Living room, fireplace"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-12-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-11-1024x1024.jpg",
           "caption": "Living room, fireplace"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-13-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-12-1024x1024.jpg",
           "caption": "Living room"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-14-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-13-1024x1024.jpg",
           "caption": "Aerial view, land"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-15-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-14-1024x1024.jpg",
           "caption": "Detached house exterior, garden"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-16-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-15-1024x1024.jpg",
           "caption": "Aerial view, land"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-17-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-16-1024x1024.jpg",
           "caption": "Conservatory interior, french doors leading to garden"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-18-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-17-1024x1024.jpg",
           "caption": "Conservatory interior"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-19-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-18-1024x1024.jpg",
           "caption": "Conservatory interior, french doors leading to garden"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-20-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-19-1024x1024.jpg",
           "caption": "Landing"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-21-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-20-1024x1024.jpg",
           "caption": "Bedroom"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-22-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-21-1024x1024.jpg",
           "caption": "Bedroom"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-23-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-22-1024x1024.jpg",
           "caption": "Bedroom"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-24-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-23-1024x1024.jpg",
           "caption": "Bedroom"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-25-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-24-1024x1024.jpg",
           "caption": "Bedroom"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-26-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-25-1024x1024.jpg",
           "caption": "Hallway"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-27-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-26-1024x1024.jpg",
           "caption": "Bathroom"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-28-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-27-1024x1024.jpg",
           "caption": "Garden view"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-29-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-28-1024x1024.jpg",
           "caption": "Bathroom"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-30-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-29-1024x1024.jpg",
           "caption": "Bedroom"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-31-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-30-1024x1024.jpg",
           "caption": "Bedroom"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-32-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-31-1024x1024.jpg",
           "caption": "Bedroom"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-33-1024x1024.jpg",
-          "caption": "Garden view"
-        },
-        {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-34-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-32-1024x1024.jpg",
           "caption": "Master bedroom"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-35-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-33-1024x1024.jpg",
           "caption": "Outbuilding exterior, out buildings"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-36-1024x1024.jpg",
-          "caption": "Outbuilding exterior, out buildings"
-        },
-        {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-37-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-34-1024x1024.jpg",
           "caption": "Garden view, garden"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-38-1024x1024.jpg",
-          "caption": "Detached house exterior, garden"
-        },
-        {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-39-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-35-1024x1024.jpg",
           "caption": "Garden view, garden"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-40-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-36-1024x1024.jpg",
           "caption": "Garage interior, garage"
         },
         {
-          "url": "https://media.onthemarket.com/properties/17490284/1556362614/image-41-1024x1024.jpg",
+          "url": "https://media.onthemarket.com/properties/17490284/1661852899/image-37-1024x1024.jpg",
           "caption": "Detached house exterior"
         },
         {
@@ -387,7 +371,7 @@
         }
       ],
       "photosSourceUrl": "https://www.onthemarket.com/details/17490284/",
-      "photosChecked": "2026-12-01T06:50:04.164Z",
+      "photosChecked": "2026-12-03T04:57:24.027Z",
       "postcode": "SY23 3ND",
       "address": "",
       "links": [
@@ -492,7 +476,7 @@
         }
       ],
       "photosSourceUrl": "https://www.onthemarket.com/details/20404516/",
-      "photosChecked": "2026-12-01T06:50:04.164Z",
+      "photosChecked": "2026-12-03T04:57:24.027Z",
       "postcode": "SY12 0ND",
       "address": "",
       "links": [
@@ -884,7 +868,7 @@
         }
       ],
       "photosSourceUrl": "https://www.landsale.co.uk/properties/147973",
-      "photosChecked": "2026-12-01T06:50:04.164Z",
+      "photosChecked": "2026-12-03T04:57:24.027Z",
       "postcode": "",
       "address": "",
       "links": [
@@ -1082,7 +1066,7 @@
         }
       ],
       "photosSourceUrl": "https://www.landsale.co.uk/properties/152567",
-      "photosChecked": "2026-12-02T04:24:22.539Z"
+      "photosChecked": "2026-12-03T04:57:24.027Z"
     },
     {
       "id": "search-e0a57bc18254eaac",
@@ -1288,7 +1272,7 @@
         }
       ],
       "photosSourceUrl": "https://www.landsale.co.uk/properties/135327",
-      "photosChecked": "2026-12-02T04:24:22.539Z"
+      "photosChecked": "2026-12-03T04:57:24.027Z"
     },
     {
       "id": "search-445ae15a13de8a07",
@@ -1580,7 +1564,7 @@
         }
       ],
       "photosSourceUrl": "https://www.landsale.co.uk/properties/149835",
-      "photosChecked": "2026-12-01T06:50:04.164Z"
+      "photosChecked": "2026-12-03T04:57:24.027Z"
     },
     {
       "id": "search-ef02da6d2950294d",
@@ -1818,7 +1802,7 @@
         }
       ],
       "photosSourceUrl": "https://www.landsale.co.uk/properties/111767",
-      "photosChecked": "2026-12-01T06:50:04.164Z"
+      "photosChecked": "2026-12-03T04:57:24.027Z"
     },
     {
       "id": "search-84c4169e049d10e4",
@@ -2297,7 +2281,7 @@
         }
       ],
       "photosSourceUrl": "https://www.landsale.co.uk/properties/114472",
-      "photosChecked": "2026-12-01T06:50:04.164Z"
+      "photosChecked": "2026-12-03T04:57:24.027Z"
     },
     {
       "id": "search-174aec06a1880517",
@@ -2539,7 +2523,7 @@
         }
       ],
       "photosSourceUrl": "https://www.landsale.co.uk/properties/160402",
-      "photosChecked": "2026-12-01T06:50:04.164Z"
+      "photosChecked": "2026-12-03T04:57:24.027Z"
     },
     {
       "id": "search-bfaa15db34f07c06",
@@ -2756,7 +2740,7 @@
         }
       ],
       "photosSourceUrl": "https://www.landsale.co.uk/properties/156401",
-      "photosChecked": "2026-12-02T04:24:22.539Z"
+      "photosChecked": "2026-12-03T04:57:24.027Z"
     }
   ],
   "searchOffsets": {
@@ -2772,18 +2756,18 @@
     "site:landsale.co.uk Powys acres \"for sale\"": 0,
     "site:landsale.co.uk Ceredigion acres \"for sale\"": 0,
     "site:landsale.co.uk Mid Wales acres \"for sale\"": 0,
-    "site:rightmove.co.uk Shropshire land detached \"for sale\"": 1,
-    "site:rightmove.co.uk Powys land detached \"for sale\"": 3,
-    "site:rightmove.co.uk Ceredigion land detached \"for sale\"": 2,
-    "site:rightmove.co.uk Mid Wales land detached \"for sale\"": 0,
-    "site:onthemarket.com Shropshire land detached \"for sale\"": 0,
-    "site:onthemarket.com Powys land detached \"for sale\"": 6,
-    "site:onthemarket.com Ceredigion land detached \"for sale\"": 1,
-    "site:onthemarket.com Mid Wales land detached \"for sale\"": 3,
-    "site:landsale.co.uk Shropshire land detached \"for sale\"": 6,
-    "site:landsale.co.uk Powys land detached \"for sale\"": 6,
-    "site:landsale.co.uk Ceredigion land detached \"for sale\"": 6,
-    "site:landsale.co.uk Mid Wales land detached \"for sale\"": 6,
+    "site:rightmove.co.uk Shropshire land detached \"for sale\"": 2,
+    "site:rightmove.co.uk Powys land detached \"for sale\"": 0,
+    "site:rightmove.co.uk Ceredigion land detached \"for sale\"": 3,
+    "site:rightmove.co.uk Mid Wales land detached \"for sale\"": 1,
+    "site:onthemarket.com Shropshire land detached \"for sale\"": 1,
+    "site:onthemarket.com Powys land detached \"for sale\"": 0,
+    "site:onthemarket.com Ceredigion land detached \"for sale\"": 2,
+    "site:onthemarket.com Mid Wales land detached \"for sale\"": 4,
+    "site:landsale.co.uk Shropshire land detached \"for sale\"": 0,
+    "site:landsale.co.uk Powys land detached \"for sale\"": 0,
+    "site:landsale.co.uk Ceredigion land detached \"for sale\"": 0,
+    "site:landsale.co.uk Mid Wales land detached \"for sale\"": 0,
     "site:rightmove.co.uk Shropshire smallholding \"for sale\"": 1,
     "site:rightmove.co.uk Powys smallholding \"for sale\"": 2,
     "site:rightmove.co.uk Ceredigion smallholding \"for sale\"": 3,
@@ -2797,200 +2781,8 @@
     "site:landsale.co.uk Ceredigion smallholding \"for sale\"": 6,
     "site:landsale.co.uk Mid Wales smallholding \"for sale\"": 6
   },
-  "searchCycle": 166,
+  "searchCycle": 167,
   "discoveryQueue": [
-    {
-      "url": "https://www.landsale.co.uk/properties/111099",
-      "title": "28 Acre Smallholding for Sale in Dyffryn Arth, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/173641160",
-      "title": "4 bedroom smallholding for sale in Dyffryn Crawnon, Llangynidr, Crickhowell, Powys., NP8"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/168196154",
-      "title": "5 bedroom smallholding for sale in Llanarth, Ceredigion, SA47"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/138754",
-      "title": "25 Acre Farmhouse for Sale in Clee St. Margaret, Shropshire | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/174205601",
-      "title": "4 bedroom farm house for sale in Cray, Brecon, Powys., LD3"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/117360",
-      "title": "2.25 Acre Smallholding for Sale in Llanarthney, Carmarthenshire | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/166002308",
-      "title": "4 bedroom smallholding for sale in Llwyncelyn, Cilgerran, Cardigan, SA43"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/116487",
-      "title": "2.5 Acre Smallholding for Sale in Trawsgoed, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/91241451",
-      "title": "3 bedroom smallholding for sale in Henne Fawr, Tufton, Clarbeston Road, Pembs, SA63 4TL, SA63"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/151791254",
-      "title": "4 bedroom smallholding for sale in Mynyddcerrig, Llanelli, SA15"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/95474",
-      "title": "Development Land for Sale in Newtown and Llanllwchaiarn, Powys | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/153614954",
-      "title": "Smallholding for sale in Ponterwyd, Aberystwyth, SY23"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/89311659",
-      "title": "4 bedroom smallholding for sale in Lledrod, Aberystwyth, SY23"
-    },
-    {
-      "url": "https://www.onthemarket.com/details/17269433/",
-      "title": "Llwyncelyn, Cilgerran, Cardigan 4 bed property with land for sale - £625,000"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/159032363",
-      "title": "4 bedroom smallholding for sale in Llanboidy, Whitland, SA34"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/119610",
-      "title": "2.11 Acre Smallholding for Sale in Lampeter, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/159942950",
-      "title": "5 bedroom smallholding for sale in Borth, Cardiganshire, Ceredigion, Mid Wales, SY24"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/128490",
-      "title": "3 Acre Smallholding for Sale in Llandysul, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/150410",
-      "title": "2 Acre Smallholding for Sale in Llandysul, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/153826757",
-      "title": "3 bedroom smallholding for sale in Cold Blow, Narberth, SA67"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/109860",
-      "title": "13 Acre Smallholding for Sale in Beulah, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/162047",
-      "title": "4 Acres of Conversion Land for Sale in Llanbrynmair, Powys | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/155372",
-      "title": "Conversion Land by Auction in Maescar, Powys | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/169425515",
-      "title": "Land for sale in Llanfyllin, Powys, SY22"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/170188415",
-      "title": "3 bedroom smallholding for sale in Pool Quay, Welshpool, SY21"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/140140205",
-      "title": "Land for sale in Meaton Farm, Meaton Lane, Kinlet, DY14"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/153557123",
-      "title": "Check out this 6 bedroom smallholding for sale on Rightmove"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/95073687",
-      "title": "Equestrian facility for sale in Stapleton, Presteigne, Herefordshire, LD8"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/162944636",
-      "title": "Check out this Smallholding for sale on Rightmove"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/92472807",
-      "title": "Check out this 3 bedroom smallholding for sale on Rightmove"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/148833665",
-      "title": "5 bedroom smallholding for sale in Penbontrhydyfothau, New Quay, SA44"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/171080135",
-      "title": "4 bedroom smallholding for sale in Pontgarreg, Llandysul, SA44"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/89489040",
-      "title": "5 bedroom smallholding for sale in Rhydlewis, Llandysul, SA44"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/87550203",
-      "title": "4 bedroom smallholding for sale in Beulah, Newcastle Emlyn, SA38"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/161836640",
-      "title": "3 bedroom smallholding for sale in Merthyr Cynog, Brecon, LD3"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/94459596",
-      "title": "Check out this 3 bedroom smallholding for sale on Rightmove"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/125812",
-      "title": "26 Acre Farm for Sale in Mainstone, Shropshire | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/84854",
-      "title": "11.75 Acre Equestrian property for Sale in Hopton Wafers, Shropshire | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/127722",
-      "title": "13 Acre Farmhouse for Sale in Neston, Cheshire West and Chester | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/141333",
-      "title": "53.32 Acre Farm for Sale in Pen-y-Bont-Fawr, Powys | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/145572",
-      "title": "4.5 Acre Smallholding for Sale in Llandysul, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/84651",
-      "title": "15 Acre Smallholding for Sale in Ystrad Meurig, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/132476",
-      "title": "28 Acre Smallholding for Sale in Maenclochog, Pembrokeshire | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/160083410",
-      "title": "3 bedroom smallholding for sale in Cwrtnewydd, Llanybydder, SA40"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/163891265",
-      "title": "2 bedroom smallholding for sale in Sarnau, Near Cardigan , SA44"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/88873884",
-      "title": "Check out this 3 bedroom smallholding for sale on Rightmove"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/153057047",
-      "title": "Check out this 4 bedroom smallholding for sale on Rightmove"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/108804",
-      "title": "5.5 Acre Smallholding for Sale in Lledrod, Ceredigion | LandSale"
-    },
     {
       "url": "https://www.rightmove.co.uk/properties/160831556",
       "title": "5 bedroom detached house for sale in Rhydlewis, Ceredigion, SA44"
@@ -3842,21 +3634,148 @@
     {
       "url": "https://www.landsale.co.uk/properties/119441",
       "title": "3.5 Acre House with Land for Sale in Llangynog, Powys | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/168196154",
+      "title": "5 bedroom smallholding for sale in Llanarth, Ceredigion, SA47"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/173641160",
+      "title": "4 bedroom smallholding for sale in Dyffryn Crawnon, Llangynidr, Crickhowell, Powys., NP8"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/174205601",
+      "title": "4 bedroom farm house for sale in Cray, Brecon, Powys., LD3"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/111099",
+      "title": "28 Acre Smallholding for Sale in Dyffryn Arth, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/166002308",
+      "title": "4 bedroom smallholding for sale in Llwyncelyn, Cilgerran, Cardigan, SA43"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/138754",
+      "title": "25 Acre Farmhouse for Sale in Clee St. Margaret, Shropshire | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/91241451",
+      "title": "3 bedroom smallholding for sale in Henne Fawr, Tufton, Clarbeston Road, Pembs, SA63 4TL, SA63"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/151791254",
+      "title": "4 bedroom smallholding for sale in Mynyddcerrig, Llanelli, SA15"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/116487",
+      "title": "2.5 Acre Smallholding for Sale in Trawsgoed, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/117360",
+      "title": "2.25 Acre Smallholding for Sale in Llanarthney, Carmarthenshire | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/153614954",
+      "title": "Smallholding for sale in Ponterwyd, Aberystwyth, SY23"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/89311659",
+      "title": "4 bedroom smallholding for sale in Lledrod, Aberystwyth, SY23"
+    },
+    {
+      "url": "https://www.onthemarket.com/details/17269433/",
+      "title": "Llwyncelyn, Cilgerran, Cardigan 4 bed property with land for sale - £625,000"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/159032363",
+      "title": "4 bedroom smallholding for sale in Llanboidy, Whitland, SA34"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/95474",
+      "title": "Development Land for Sale in Newtown and Llanllwchaiarn, Powys | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/159942950",
+      "title": "5 bedroom smallholding for sale in Borth, Cardiganshire, Ceredigion, Mid Wales, SY24"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/119610",
+      "title": "2.11 Acre Smallholding for Sale in Lampeter, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/128490",
+      "title": "3 Acre Smallholding for Sale in Llandysul, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/153826757",
+      "title": "3 bedroom smallholding for sale in Cold Blow, Narberth, SA67"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/150410",
+      "title": "2 Acre Smallholding for Sale in Llandysul, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/162047",
+      "title": "4 Acres of Conversion Land for Sale in Llanbrynmair, Powys | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/109860",
+      "title": "13 Acre Smallholding for Sale in Beulah, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/169425515",
+      "title": "Land for sale in Llanfyllin, Powys, SY22"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/170188415",
+      "title": "3 bedroom smallholding for sale in Pool Quay, Welshpool, SY21"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/155372",
+      "title": "Conversion Land by Auction in Maescar, Powys | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/140140205",
+      "title": "Land for sale in Meaton Farm, Meaton Lane, Kinlet, DY14"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/153557123",
+      "title": "Check out this 6 bedroom smallholding for sale on Rightmove"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/160083410",
+      "title": "3 bedroom smallholding for sale in Cwrtnewydd, Llanybydder, SA40"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/163891265",
+      "title": "2 bedroom smallholding for sale in Sarnau, Near Cardigan , SA44"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/88873884",
+      "title": "Check out this 3 bedroom smallholding for sale on Rightmove"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/153057047",
+      "title": "Check out this 4 bedroom smallholding for sale on Rightmove"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/108804",
+      "title": "5.5 Acre Smallholding for Sale in Lledrod, Ceredigion | LandSale"
     }
   ],
   "searchReport": {
-    "resultsReturned": 160,
-    "candidateListings": 285,
-    "pagesChecked": 24,
-    "pagesUnavailable": 24,
-    "matchingListings": 3,
-    "newProperties": 1,
-    "queued": 261,
+    "resultsReturned": 126,
+    "candidateListings": 261,
+    "pagesChecked": 16,
+    "pagesUnavailable": 32,
+    "matchingListings": 0,
+    "newProperties": 0,
+    "queued": 245,
     "rejected": {
-      "land missing or ambiguous": 3,
-      "above budget": 15,
-      "too little land": 2,
-      "rural setting not confirmed": 1
+      "above budget": 7,
+      "not available for sale": 8,
+      "land missing or ambiguous": 1
     }
   }
 }
