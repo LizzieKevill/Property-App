@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T14:18:36.400Z",
-  "lastSearchAt": "2026-12-05T14:18:36.400Z",
-  "searchStatus": "Search completed: 225 results, 10 listing pages checked, 1 matches, 0 new houses. 282 awaiting a later check.",
+  "updatedAt": "2026-12-05T22:17:46.407Z",
+  "lastSearchAt": "2026-12-05T22:17:46.407Z",
+  "searchStatus": "Search completed: 233 results, 0 listing pages checked, 0 matches, 0 new houses. 295 awaiting a later check.",
   "properties": [
     {
       "id": "real-hafodty",
@@ -2744,18 +2744,18 @@
     }
   ],
   "searchOffsets": {
-    "site:rightmove.co.uk Shropshire acres \"for sale\"": 4,
-    "site:rightmove.co.uk Powys acres \"for sale\"": 3,
-    "site:rightmove.co.uk Ceredigion acres \"for sale\"": 2,
-    "site:rightmove.co.uk Mid Wales acres \"for sale\"": 0,
-    "site:onthemarket.com Shropshire acres \"for sale\"": 3,
-    "site:onthemarket.com Powys acres \"for sale\"": 3,
-    "site:onthemarket.com Ceredigion acres \"for sale\"": 4,
-    "site:onthemarket.com Mid Wales acres \"for sale\"": 4,
-    "site:landsale.co.uk Shropshire acres \"for sale\"": 1,
-    "site:landsale.co.uk Powys acres \"for sale\"": 1,
-    "site:landsale.co.uk Ceredigion acres \"for sale\"": 1,
-    "site:landsale.co.uk Mid Wales acres \"for sale\"": 1,
+    "site:rightmove.co.uk Shropshire acres \"for sale\"": 0,
+    "site:rightmove.co.uk Powys acres \"for sale\"": 0,
+    "site:rightmove.co.uk Ceredigion acres \"for sale\"": 3,
+    "site:rightmove.co.uk Mid Wales acres \"for sale\"": 1,
+    "site:onthemarket.com Shropshire acres \"for sale\"": 4,
+    "site:onthemarket.com Powys acres \"for sale\"": 4,
+    "site:onthemarket.com Ceredigion acres \"for sale\"": 5,
+    "site:onthemarket.com Mid Wales acres \"for sale\"": 0,
+    "site:landsale.co.uk Shropshire acres \"for sale\"": 2,
+    "site:landsale.co.uk Powys acres \"for sale\"": 2,
+    "site:landsale.co.uk Ceredigion acres \"for sale\"": 2,
+    "site:landsale.co.uk Mid Wales acres \"for sale\"": 2,
     "site:rightmove.co.uk Shropshire land detached \"for sale\"": 3,
     "site:rightmove.co.uk Powys land detached \"for sale\"": 1,
     "site:rightmove.co.uk Ceredigion land detached \"for sale\"": 0,
@@ -2781,200 +2781,8 @@
     "site:landsale.co.uk Ceredigion smallholding \"for sale\"": 1,
     "site:landsale.co.uk Mid Wales smallholding \"for sale\"": 1
   },
-  "searchCycle": 171,
+  "searchCycle": 172,
   "discoveryQueue": [
-    {
-      "url": "https://www.rightmove.co.uk/properties/87530661",
-      "title": "Check out this 5 bedroom smallholding for sale on Rightmove"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/152524",
-      "title": "19.5 Acre House with Land for Sale in Ashton Hayes and Horton-cum-Peel, Cheshire West and Chester | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/144458",
-      "title": "Pub for Sale in Maescar, Powys | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/88236936",
-      "title": "3 bedroom smallholding for sale in Llanpumsaint, Carmarthen, SA33"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/171633971",
-      "title": "5 bedroom smallholding for sale in Brithdir, Rhydlewis, Llandysul, Ceredigion, SA44 5SN, SA44"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/90574",
-      "title": "Pub for Sale in Llanllwchaiarn, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/160736522",
-      "title": "Check out this 4 bedroom smallholding for sale on Rightmove"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/160718201",
-      "title": "Check out this 3 bedroom smallholding for sale on Rightmove"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/171572483",
-      "title": "8 bedroom smallholding for sale in Llanboidy, Whitland, SA34"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/168381068",
-      "title": "Smallholding for sale in Pentregat, Nr Llangrannog, SA44"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/174886079",
-      "title": "Land for sale in Barn & Land At St. Peters Farm, Middle Drove, Marshland St. James, PE14"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/164052",
-      "title": "Development Land by Auction in Southend East and Rochford, Southend-on-Sea | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/119167",
-      "title": "2.3 Acres of Agricultural Land for Sale in Henfynyw, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/117845",
-      "title": "0.35 Acres of Development Land for Sale in Whittington, Shropshire | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/89521",
-      "title": "22.99 acres of Residential Land for Sale in Sutton upon Tern, Shropshire | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/117022",
-      "title": "1.5 Acre House with Land for Sale in Cadfarch, Powys | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/82010",
-      "title": "Development Land for Sale in Llangrannog, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/132019",
-      "title": "Undeveloped Land for Sale in Whitchurch Urban, Shropshire | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/165239822",
-      "title": "Check out this 5 bedroom detached house for sale on Rightmove"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/117008",
-      "title": "6.36 Acre Farmhouse for Sale in Ruckley and Langley, Shropshire | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/119441",
-      "title": "3.5 Acre House with Land for Sale in Llangynog, Powys | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/168196154",
-      "title": "5 bedroom smallholding for sale in Llanarth, Ceredigion, SA47"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/173641160",
-      "title": "4 bedroom smallholding for sale in Dyffryn Crawnon, Llangynidr, Crickhowell, Powys., NP8"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/174205601",
-      "title": "4 bedroom farm house for sale in Cray, Brecon, Powys., LD3"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/111099",
-      "title": "28 Acre Smallholding for Sale in Dyffryn Arth, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/166002308",
-      "title": "4 bedroom smallholding for sale in Llwyncelyn, Cilgerran, Cardigan, SA43"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/138754",
-      "title": "25 Acre Farmhouse for Sale in Clee St. Margaret, Shropshire | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/91241451",
-      "title": "3 bedroom smallholding for sale in Henne Fawr, Tufton, Clarbeston Road, Pembs, SA63 4TL, SA63"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/151791254",
-      "title": "4 bedroom smallholding for sale in Mynyddcerrig, Llanelli, SA15"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/116487",
-      "title": "2.5 Acre Smallholding for Sale in Trawsgoed, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/117360",
-      "title": "2.25 Acre Smallholding for Sale in Llanarthney, Carmarthenshire | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/153614954",
-      "title": "Smallholding for sale in Ponterwyd, Aberystwyth, SY23"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/89311659",
-      "title": "4 bedroom smallholding for sale in Lledrod, Aberystwyth, SY23"
-    },
-    {
-      "url": "https://www.onthemarket.com/details/17269433/",
-      "title": "Llwyncelyn, Cilgerran, Cardigan 4 bed property with land for sale - £625,000"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/159032363",
-      "title": "4 bedroom smallholding for sale in Llanboidy, Whitland, SA34"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/95474",
-      "title": "Development Land for Sale in Newtown and Llanllwchaiarn, Powys | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/159942950",
-      "title": "5 bedroom smallholding for sale in Borth, Cardiganshire, Ceredigion, Mid Wales, SY24"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/119610",
-      "title": "2.11 Acre Smallholding for Sale in Lampeter, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/128490",
-      "title": "3 Acre Smallholding for Sale in Llandysul, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/153826757",
-      "title": "3 bedroom smallholding for sale in Cold Blow, Narberth, SA67"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/150410",
-      "title": "2 Acre Smallholding for Sale in Llandysul, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/162047",
-      "title": "4 Acres of Conversion Land for Sale in Llanbrynmair, Powys | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/109860",
-      "title": "13 Acre Smallholding for Sale in Beulah, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/169425515",
-      "title": "Land for sale in Llanfyllin, Powys, SY22"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/170188415",
-      "title": "3 bedroom smallholding for sale in Pool Quay, Welshpool, SY21"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/155372",
-      "title": "Conversion Land by Auction in Maescar, Powys | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/140140205",
-      "title": "Land for sale in Meaton Farm, Meaton Lane, Kinlet, DY14"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/153557123",
-      "title": "Check out this 6 bedroom smallholding for sale on Rightmove"
-    },
     {
       "url": "https://www.rightmove.co.uk/properties/160083410",
       "title": "3 bedroom smallholding for sale in Cwrtnewydd, Llanybydder, SA40"
@@ -3910,21 +3718,260 @@
     {
       "url": "https://www.rightmove.co.uk/properties/162913913",
       "title": "4 bedroom smallholding for sale in Maesllyn,Llandysul,Ceredigion. SA44 5LD, SA44"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/87968802",
+      "title": "9 bedroom country house for sale in Ludstone Hall, Ludstone, Claverley, Shropshire, WV5"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/87957189",
+      "title": "9 bedroom detached house for sale in Claverley, Shropshire, WV5"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/159134645",
+      "title": "4 bedroom detached house for sale in Rhallt, Trelydan, Welshpool, Powys, SY21"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/165179549",
+      "title": "4 bedroom detached house for sale in Llandrinio, Llanymynech, Powys, SY22"
+    },
+    {
+      "url": "https://www.onthemarket.com/details/17540681/",
+      "title": "Land At Dolhafren, Caersws, Powys, SY17 Land for sale - £315,000"
+    },
+    {
+      "url": "https://www.onthemarket.com/details/9289409/",
+      "title": "Madeley Road, Beckbury, TF11 Land - £900,000"
+    },
+    {
+      "url": "https://www.onthemarket.com/details/14888403/",
+      "title": "3 bedroom detached house for sale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/116925",
+      "title": "11.4 Acre Pasture for Sale in Brecon, Powys | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/147760",
+      "title": "35.88 Acres of Agricultural Land for Sale in Llanfair Clydogau, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/140533",
+      "title": "7.5 Acre Farmhouse for Sale in Ceredigion, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/158481",
+      "title": "8 Acre Holiday Let Property for Sale in Aberystwyth, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/91163",
+      "title": "9.1 Acre House with Land for Sale in Cardigan, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/134656",
+      "title": "12.3 Acre Smallholding for Sale in Henfynyw, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/87530661",
+      "title": "Check out this 5 bedroom smallholding for sale on Rightmove"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/88236936",
+      "title": "3 bedroom smallholding for sale in Llanpumsaint, Carmarthen, SA33"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/171633971",
+      "title": "5 bedroom smallholding for sale in Brithdir, Rhydlewis, Llandysul, Ceredigion, SA44 5SN, SA44"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/152524",
+      "title": "19.5 Acre House with Land for Sale in Ashton Hayes and Horton-cum-Peel, Cheshire West and Chester | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/144458",
+      "title": "Pub for Sale in Maescar, Powys | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/160736522",
+      "title": "Check out this 4 bedroom smallholding for sale on Rightmove"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/160718201",
+      "title": "Check out this 3 bedroom smallholding for sale on Rightmove"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/168381068",
+      "title": "Smallholding for sale in Pentregat, Nr Llangrannog, SA44"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/90574",
+      "title": "Pub for Sale in Llanllwchaiarn, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/171572483",
+      "title": "8 bedroom smallholding for sale in Llanboidy, Whitland, SA34"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/174886079",
+      "title": "Land for sale in Barn & Land At St. Peters Farm, Middle Drove, Marshland St. James, PE14"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/119167",
+      "title": "2.3 Acres of Agricultural Land for Sale in Henfynyw, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/164052",
+      "title": "Development Land by Auction in Southend East and Rochford, Southend-on-Sea | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/117845",
+      "title": "0.35 Acres of Development Land for Sale in Whittington, Shropshire | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/82010",
+      "title": "Development Land for Sale in Llangrannog, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/117022",
+      "title": "1.5 Acre House with Land for Sale in Cadfarch, Powys | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/165239822",
+      "title": "Check out this 5 bedroom detached house for sale on Rightmove"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/132019",
+      "title": "Undeveloped Land for Sale in Whitchurch Urban, Shropshire | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/117008",
+      "title": "6.36 Acre Farmhouse for Sale in Ruckley and Langley, Shropshire | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/89521",
+      "title": "22.99 acres of Residential Land for Sale in Sutton upon Tern, Shropshire | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/173641160",
+      "title": "4 bedroom smallholding for sale in Dyffryn Crawnon, Llangynidr, Crickhowell, Powys., NP8"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/168196154",
+      "title": "5 bedroom smallholding for sale in Llanarth, Ceredigion, SA47"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/174205601",
+      "title": "4 bedroom farm house for sale in Cray, Brecon, Powys., LD3"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/119441",
+      "title": "3.5 Acre House with Land for Sale in Llangynog, Powys | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/166002308",
+      "title": "4 bedroom smallholding for sale in Llwyncelyn, Cilgerran, Cardigan, SA43"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/111099",
+      "title": "28 Acre Smallholding for Sale in Dyffryn Arth, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/91241451",
+      "title": "3 bedroom smallholding for sale in Henne Fawr, Tufton, Clarbeston Road, Pembs, SA63 4TL, SA63"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/151791254",
+      "title": "4 bedroom smallholding for sale in Mynyddcerrig, Llanelli, SA15"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/138754",
+      "title": "25 Acre Farmhouse for Sale in Clee St. Margaret, Shropshire | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/153614954",
+      "title": "Smallholding for sale in Ponterwyd, Aberystwyth, SY23"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/89311659",
+      "title": "4 bedroom smallholding for sale in Lledrod, Aberystwyth, SY23"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/117360",
+      "title": "2.25 Acre Smallholding for Sale in Llanarthney, Carmarthenshire | LandSale"
+    },
+    {
+      "url": "https://www.onthemarket.com/details/17269433/",
+      "title": "Llwyncelyn, Cilgerran, Cardigan 4 bed property with land for sale - £625,000"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/159032363",
+      "title": "4 bedroom smallholding for sale in Llanboidy, Whitland, SA34"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/116487",
+      "title": "2.5 Acre Smallholding for Sale in Trawsgoed, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/159942950",
+      "title": "5 bedroom smallholding for sale in Borth, Cardiganshire, Ceredigion, Mid Wales, SY24"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/95474",
+      "title": "Development Land for Sale in Newtown and Llanllwchaiarn, Powys | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/153826757",
+      "title": "3 bedroom smallholding for sale in Cold Blow, Narberth, SA67"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/119610",
+      "title": "2.11 Acre Smallholding for Sale in Lampeter, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/128490",
+      "title": "3 Acre Smallholding for Sale in Llandysul, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/150410",
+      "title": "2 Acre Smallholding for Sale in Llandysul, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/169425515",
+      "title": "Land for sale in Llanfyllin, Powys, SY22"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/109860",
+      "title": "13 Acre Smallholding for Sale in Beulah, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/170188415",
+      "title": "3 bedroom smallholding for sale in Pool Quay, Welshpool, SY21"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/140140205",
+      "title": "Land for sale in Meaton Farm, Meaton Lane, Kinlet, DY14"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/162047",
+      "title": "4 Acres of Conversion Land for Sale in Llanbrynmair, Powys | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/153557123",
+      "title": "Check out this 6 bedroom smallholding for sale on Rightmove"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/155372",
+      "title": "Conversion Land by Auction in Maescar, Powys | LandSale"
     }
   ],
   "searchReport": {
-    "resultsReturned": 225,
-    "candidateListings": 292,
-    "pagesChecked": 10,
-    "pagesUnavailable": 38,
-    "matchingListings": 1,
+    "resultsReturned": 233,
+    "candidateListings": 295,
+    "pagesChecked": 0,
+    "pagesUnavailable": 48,
+    "matchingListings": 0,
     "newProperties": 0,
-    "queued": 282,
-    "rejected": {
-      "not available for sale": 3,
-      "above budget": 4,
-      "land missing or ambiguous": 1,
-      "too little land": 1
-    }
+    "queued": 295,
+    "rejected": {}
   }
 }
