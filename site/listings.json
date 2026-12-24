@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T06:13:06.452Z",
-  "lastSearchAt": "2026-12-24T06:13:06.452Z",
-  "searchStatus": "Search completed: 218 results, 17 listing pages checked, 3 matches, 0 new houses. 283 awaiting a later check.",
+  "updatedAt": "2026-12-24T13:47:53.229Z",
+  "lastSearchAt": "2026-12-24T13:47:53.229Z",
+  "searchStatus": "Search completed: 220 results, 12 listing pages checked, 1 matches, 1 new houses. 283 awaiting a later check.",
   "properties": [
     {
       "id": "real-hafodty",
@@ -2839,6 +2839,271 @@
       ],
       "photosSourceUrl": "https://www.onthemarket.com/details/14888403/",
       "photosChecked": "2026-12-24T06:13:13.848Z"
+    },
+    {
+      "id": "search-164a2446b4e62692",
+      "title": "Oakley Park, Llanidloes, SY18",
+      "area": "Oakley Park, Llanidloes, SY18",
+      "postcode": "",
+      "address": "",
+      "region": "Mid Wales",
+      "price": 480000,
+      "acres": 4.36,
+      "beds": 6,
+      "baths": null,
+      "type": "Detached",
+      "setting": "Rural",
+      "condition": "Renovation",
+      "source": "LandSale",
+      "url": "https://www.landsale.co.uk/properties/153446",
+      "links": [],
+      "sample": false,
+      "seen": false,
+      "decision": "",
+      "folders": [],
+      "notes": "",
+      "history": [
+        {
+          "date": "2026-12-24",
+          "price": 480000
+        }
+      ],
+      "created": 1798120073229,
+      "observedAt": "2026-12-24T13:47:53.229Z",
+      "lat": 52.466621,
+      "lon": -3.488952,
+      "availability": "Advertised for sale — confirm with agent",
+      "checked": "2026-12-24",
+      "dataQuality": "listing-page",
+      "priceQualifier": "Listing-page price — confirm",
+      "access": "Not verified",
+      "planning": "Not verified",
+      "cautions": "Automatically matched from the original advert. Verify land boundaries, road access, availability and planning with the agent. Permission to build is not confirmed.",
+      "summary": "Price, land and bedroom details checked against the original listing.",
+      "photos": [
+        {
+          "url": "https://img.landsale.co.uk/images/properties/a824c806cb2ed35cf898e7f07b2c166c.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/3e453032f37f2ba2166bde4377e7629a.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/7046a80374146127911cb1663f637982.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/748c8a3ef60c0943cfce3b523745c274.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/5f05b2a1fbc751f3789ea47ff7fab113.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/dba750d9340569fcb15690f1d30fc47e.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/78f56f2a5e8102ff184ba4d2893bc3f0.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/e210f08aae953d601a7d2634495d558d.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/a230452aced1f5f676bf3ca715819839.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/44c9bc802b33a5b9687850b7c198f467.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/8e212c446b52de18aec5650387ff1108.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/8d3e67e1301bb44880d8ab1538eebb25.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/f079695cafd998fda40cb3a6153ca2e6.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/5ad82a9f8f45fcd11f3a844551e04f8c.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/be902dc591751050a2535b0b22a65742.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/5a98fe08f3aac5505b7d07bc0a19806c.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/eaee4a4abe6fda3576f48912975a9a0d.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/40008b24f5c04e2dea329b899d6ace9d.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/936f4eee265aa7e88187a1cec3f07ccf.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/ee33399647e4976ee4b3cd11ada31fe7.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/308ec61e0d431478d1dc4a36a6d21267.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/bb710b0c5581747a83cf06030027fde2.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/fc3836d0bf5048dd42240a88290ff082.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/b297d270ea29732f5f029b2477a23d63.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/53b49f85f2bfdd3a6af20bb7802d5f48.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/b6eede37e6cb46d4ded483f5ec0874a6.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/43c1e6043fd1f973c1a5b30f2d7fb74f.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/95367e897923f3266225077ee5efacc8.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/624b9557337891357cdef3a04be43b20.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/a64bd88286d1ed29ad05afa0f160a6d3.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/199d00be7aff7075c6704ffb93019cd9.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/ab347b6fc48e61a6d362e022ee89f1a7.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/0d7e9feea42562757d738d25793ac0c3.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/a9668a73912637c826d9fc913ee7353d.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/cd7e7b5f24f12506d04e27a644d66407.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/ace2e410bcbb99648c407ea4123a2fe5.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/d25a1cb4c9280863b4106caab8a130c2.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/fbea62d39e5421cfc181ea7349e18cca.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/665bcf495426a563f0d030237cafb876.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/dc6afea63c725f27bdb76a292fb2da49.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/39c3f9621e28670ba3b7e9caf4dbdc1a.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/b4c8cfc7e6acdeaad964690090a4ff82.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/e7d28cefaab34a0a4a7502217c5c9b23.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/b7a9d6f34216a4da855517b2d932614e.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/60501bad0cc47af401e3f7ca597e0cf9.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/ff2fb4292600b44cd05072e2b70d4515.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/c9783edfbb75286e674ce23a11c12b8a.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/95d3afa1ac8857c0f6737de84beef827.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/57c81d1e162a82fb53d511751e542524.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/82a322849b52ef0087d8840281e712bd.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/bc8e842d677ebdc20515c6032fce5df9.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/edcee50ebf3b64bf9291b681c35ec2f5.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/6aa018642274deb62b2c7f1f462753ad.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/d585db944e5568629b15f68358f18e00.jpeg",
+          "caption": ""
+        },
+        {
+          "url": "https://img.landsale.co.uk/images/properties/454e008f5ecba01ed9d64489d4a5f1ae.jpeg",
+          "caption": ""
+        }
+      ],
+      "photosSourceUrl": "https://www.landsale.co.uk/properties/153446",
+      "photosChecked": "2026-12-24T13:47:53.229Z"
     }
   ],
   "searchOffsets": {
@@ -2866,213 +3131,21 @@
     "site:landsale.co.uk Powys land detached \"for sale\"": 5,
     "site:landsale.co.uk Ceredigion land detached \"for sale\"": 5,
     "site:landsale.co.uk Mid Wales land detached \"for sale\"": 5,
-    "site:rightmove.co.uk Shropshire smallholding \"for sale\"": 1,
-    "site:rightmove.co.uk Powys smallholding \"for sale\"": 1,
-    "site:rightmove.co.uk Ceredigion smallholding \"for sale\"": 3,
-    "site:rightmove.co.uk Mid Wales smallholding \"for sale\"": 0,
-    "site:onthemarket.com Shropshire smallholding \"for sale\"": 0,
-    "site:onthemarket.com Powys smallholding \"for sale\"": 0,
-    "site:onthemarket.com Ceredigion smallholding \"for sale\"": 6,
-    "site:onthemarket.com Mid Wales smallholding \"for sale\"": 3,
-    "site:landsale.co.uk Shropshire smallholding \"for sale\"": 4,
-    "site:landsale.co.uk Powys smallholding \"for sale\"": 4,
-    "site:landsale.co.uk Ceredigion smallholding \"for sale\"": 4,
-    "site:landsale.co.uk Mid Wales smallholding \"for sale\"": 4
+    "site:rightmove.co.uk Shropshire smallholding \"for sale\"": 0,
+    "site:rightmove.co.uk Powys smallholding \"for sale\"": 2,
+    "site:rightmove.co.uk Ceredigion smallholding \"for sale\"": 0,
+    "site:rightmove.co.uk Mid Wales smallholding \"for sale\"": 1,
+    "site:onthemarket.com Shropshire smallholding \"for sale\"": 1,
+    "site:onthemarket.com Powys smallholding \"for sale\"": 1,
+    "site:onthemarket.com Ceredigion smallholding \"for sale\"": 0,
+    "site:onthemarket.com Mid Wales smallholding \"for sale\"": 0,
+    "site:landsale.co.uk Shropshire smallholding \"for sale\"": 5,
+    "site:landsale.co.uk Powys smallholding \"for sale\"": 5,
+    "site:landsale.co.uk Ceredigion smallholding \"for sale\"": 5,
+    "site:landsale.co.uk Mid Wales smallholding \"for sale\"": 5
   },
-  "searchCycle": 224,
+  "searchCycle": 225,
   "discoveryQueue": [
-    {
-      "url": "https://www.rightmove.co.uk/properties/165063560",
-      "title": "Check out this 5 bedroom smallholding for sale on Rightmove"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/167610782",
-      "title": "4 bedroom smallholding for sale in Merthyr Cynog, Brecon, Powys., LD3"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/136725536",
-      "title": "Land for sale in Llangynog, Oswestry, Powys, SY10"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/174036674",
-      "title": "5 bedroom smallholding for sale in Llanfrynach, Brecon, Powys., LD3"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/85687",
-      "title": "Pub for Sale in Llanidloes, Powys | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/142159",
-      "title": "13 Acre House with Land for Sale in Little Dewchurch, Herefordshire, County of | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/172479386",
-      "title": "Check out this 4 bedroom smallholding for sale on Rightmove"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/79878",
-      "title": "Pub for Sale in Ystradgynlais, Powys | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/143019",
-      "title": "0.73 Acre Pub for Sale in Llanymynech and Pant, Shropshire | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/160299020",
-      "title": "3 bedroom smallholding for sale in Rhosgoch, Builth Wells, LD2"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/159712622",
-      "title": "3 bedroom smallholding for sale in Tregraig Road, Bwlch, Brecon, Powys., LD3"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/161587043",
-      "title": "6 bedroom smallholding for sale in Llwynygroes, Tregaron, SY25"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/131997",
-      "title": "Barn Conversion for Sale in Kerry, Powys | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/118031",
-      "title": "14 Acres of Farmland for Sale in Llandwrog, Gwynedd | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/152024144",
-      "title": "3 bedroom smallholding for sale in Cwm Golau, Cyfronydd, SY21 9EY, SY21"
-    },
-    {
-      "url": "https://www.onthemarket.com/details/13248759/",
-      "title": "Studio+ Properties With Land For Sale Within 1 Mile Of Sy7 | OnTheMarket"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/161745362",
-      "title": "3 bedroom smallholding for sale in Llanrhystud, Ceredigion, SY23"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/140038",
-      "title": "11 Acre House with Land for Sale in Llanddarog, Carmarthenshire | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/165258689",
-      "title": "2 bedroom cottage for sale in Cilgerran, Cardigan, SA43"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/89902",
-      "title": "3 Acre Country Home for Sale in Trawsgoed, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/163355525",
-      "title": "Check out this 2 bedroom smallholding for sale on Rightmove"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/91818357",
-      "title": "7 bedroom detached house for sale in Kerry, Newtown, Powys, SY16"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/109763",
-      "title": "1.4 acres of Residential Land for Sale in Llangeitho, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/135183",
-      "title": "2.5 Acre House with Land for Sale in Llanfair-ar-y-bryn, Carmarthenshire | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/164591456",
-      "title": "4 bedroom farm house for sale in Slealands Burn Longtown, Carlisle, CA6 5RQ , CA6"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/127771",
-      "title": "71.73 Acre Farm for Sale in Ystrad Meurig, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/110064",
-      "title": "2 Acres of Residential Land for Sale in Llangwyryfon, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/111088",
-      "title": "2.5 Acre House with Land for Sale in Llandysul, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/111103",
-      "title": "20 Acre Country Estate for Sale in Pencarreg, Carmarthenshire | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/83899",
-      "title": "4.5 Acre Smallholding for Sale in Llanrhystyd, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/132379",
-      "title": "Smallholding for Sale in Lledrod, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/123869",
-      "title": "51 Acre Farm for Sale in Llangeitho, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/76800",
-      "title": "5 Acres of Residential Land for Sale in Tregaron, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/117985",
-      "title": "4 Acre Farmhouse for Sale in Penbryn, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/107214",
-      "title": "6.97 Acre Smallholding for Sale in Llanrhystyd, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/122792",
-      "title": "3.74 Acres of Agricultural Land for Sale in Pontypridd Town, Rhondda Cynon Taf | LandSale"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/89086542",
-      "title": "8 bedroom smallholding for sale in Stormy Down, Pyle, Bridgend, CF33"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/95746347",
-      "title": "4 bedroom smallholding for sale in Maxwellfield, Annan Road, Dumfries DG1"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/92472807",
-      "title": "Check out this 3 bedroom smallholding for sale on Rightmove"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/171080135",
-      "title": "4 bedroom smallholding for sale in Pontgarreg, Llandysul, SA44"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/90636210",
-      "title": "Check out this 4 bedroom smallholding for sale on Rightmove"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/168471473",
-      "title": "9 bedroom smallholding for sale in Mynachlogddu, Clynderwen, SA66"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/89311854",
-      "title": "2 bedroom smallholding for sale in Llanycefn, Clynderwen, SA66"
-    },
-    {
-      "url": "https://www.rightmove.co.uk/properties/88698888",
-      "title": "3 bedroom smallholding for sale in Llandissilio, Clynderwen, SA66"
-    },
-    {
-      "url": "https://www.onthemarket.com/details/16930145/",
-      "title": "Rhydlewis 4 bed property with land for sale - £479,950"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/153446",
-      "title": "4.36 Acre House with Land for Sale in Llandinam, Powys | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/145572",
-      "title": "4.5 Acre Smallholding for Sale in Llandysul, Ceredigion | LandSale"
-    },
-    {
-      "url": "https://www.landsale.co.uk/properties/113205",
-      "title": "10.5 Acre Smallholding for Sale in Llangrannog, Ceredigion | LandSale"
-    },
     {
       "url": "https://www.rightmove.co.uk/properties/162937703",
       "title": "4 bedroom smallholding for sale in Cenarth, Newcastle Emlyn, SA38"
@@ -4012,19 +4085,212 @@
     {
       "url": "https://www.rightmove.co.uk/properties/165753077",
       "title": "5 bedroom smallholding for sale in Tynreithyn, Tregaron, SY25"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/96220503",
+      "title": "7 bedroom detached house for sale in Lower Forge, Eardington, Bridgnorth, Shropshire, WV16"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/168444245",
+      "title": "Check out this 4 bedroom smallholding for sale on Rightmove"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/172448885",
+      "title": "4 bedroom smallholding for sale in Llangyndeyrn, Kidwelly, SA17"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/170963822",
+      "title": "Check out this 3 bedroom smallholding for sale on Rightmove"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/148331822",
+      "title": "3 bedroom smallholding for sale in Llangeitho, Tregaron, SY25"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/172628321",
+      "title": "Check out this 2 bedroom smallholding for sale on Rightmove"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/164735621",
+      "title": "Smallholding for sale in Pantglas Farm, Pencader, SA39"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/165918227",
+      "title": "4 bedroom smallholding for sale in Borth, Cardiganshire, Ceredigion, Mid Wales, SY24"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/88434735",
+      "title": "Check out this 3 bedroom smallholding for sale on Rightmove"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/156401",
+      "title": "3.9 Acre House with Land for Sale in Llanafanfawr, Powys | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/141333",
+      "title": "53.32 Acre Farm for Sale in Pen-y-Bont-Fawr, Powys | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/146481",
+      "title": "25.8 Acre Smallholding for Sale in Crymych, Pembrokeshire | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/167610782",
+      "title": "4 bedroom smallholding for sale in Merthyr Cynog, Brecon, Powys., LD3"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/165063560",
+      "title": "Check out this 5 bedroom smallholding for sale on Rightmove"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/174036674",
+      "title": "5 bedroom smallholding for sale in Llanfrynach, Brecon, Powys., LD3"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/136725536",
+      "title": "Land for sale in Llangynog, Oswestry, Powys, SY10"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/172479386",
+      "title": "Check out this 4 bedroom smallholding for sale on Rightmove"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/85687",
+      "title": "Pub for Sale in Llanidloes, Powys | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/142159",
+      "title": "13 Acre House with Land for Sale in Little Dewchurch, Herefordshire, County of | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/160299020",
+      "title": "3 bedroom smallholding for sale in Rhosgoch, Builth Wells, LD2"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/79878",
+      "title": "Pub for Sale in Ystradgynlais, Powys | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/159712622",
+      "title": "3 bedroom smallholding for sale in Tregraig Road, Bwlch, Brecon, Powys., LD3"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/143019",
+      "title": "0.73 Acre Pub for Sale in Llanymynech and Pant, Shropshire | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/161587043",
+      "title": "6 bedroom smallholding for sale in Llwynygroes, Tregaron, SY25"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/152024144",
+      "title": "3 bedroom smallholding for sale in Cwm Golau, Cyfronydd, SY21 9EY, SY21"
+    },
+    {
+      "url": "https://www.onthemarket.com/details/13248759/",
+      "title": "Studio+ Properties With Land For Sale Within 1 Mile Of Sy7 | OnTheMarket"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/131997",
+      "title": "Barn Conversion for Sale in Kerry, Powys | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/118031",
+      "title": "14 Acres of Farmland for Sale in Llandwrog, Gwynedd | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/161745362",
+      "title": "3 bedroom smallholding for sale in Llanrhystud, Ceredigion, SY23"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/165258689",
+      "title": "2 bedroom cottage for sale in Cilgerran, Cardigan, SA43"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/163355525",
+      "title": "Check out this 2 bedroom smallholding for sale on Rightmove"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/140038",
+      "title": "11 Acre House with Land for Sale in Llanddarog, Carmarthenshire | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/91818357",
+      "title": "7 bedroom detached house for sale in Kerry, Newtown, Powys, SY16"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/89902",
+      "title": "3 Acre Country Home for Sale in Trawsgoed, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.rightmove.co.uk/properties/164591456",
+      "title": "4 bedroom farm house for sale in Slealands Burn Longtown, Carlisle, CA6 5RQ , CA6"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/109763",
+      "title": "1.4 acres of Residential Land for Sale in Llangeitho, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/135183",
+      "title": "2.5 Acre House with Land for Sale in Llanfair-ar-y-bryn, Carmarthenshire | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/127771",
+      "title": "71.73 Acre Farm for Sale in Ystrad Meurig, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/110064",
+      "title": "2 Acres of Residential Land for Sale in Llangwyryfon, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/111088",
+      "title": "2.5 Acre House with Land for Sale in Llandysul, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/111103",
+      "title": "20 Acre Country Estate for Sale in Pencarreg, Carmarthenshire | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/83899",
+      "title": "4.5 Acre Smallholding for Sale in Llanrhystyd, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/132379",
+      "title": "Smallholding for Sale in Lledrod, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/123869",
+      "title": "51 Acre Farm for Sale in Llangeitho, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/76800",
+      "title": "5 Acres of Residential Land for Sale in Tregaron, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/117985",
+      "title": "4 Acre Farmhouse for Sale in Penbryn, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/107214",
+      "title": "6.97 Acre Smallholding for Sale in Llanrhystyd, Ceredigion | LandSale"
+    },
+    {
+      "url": "https://www.landsale.co.uk/properties/122792",
+      "title": "3.74 Acres of Agricultural Land for Sale in Pontypridd Town, Rhondda Cynon Taf | LandSale"
     }
   ],
   "searchReport": {
-    "resultsReturned": 218,
-    "candidateListings": 300,
-    "pagesChecked": 17,
-    "pagesUnavailable": 31,
-    "matchingListings": 3,
-    "newProperties": 0,
+    "resultsReturned": 220,
+    "candidateListings": 295,
+    "pagesChecked": 12,
+    "pagesUnavailable": 36,
+    "matchingListings": 1,
+    "newProperties": 1,
     "queued": 283,
     "rejected": {
-      "land missing or ambiguous": 5,
-      "above budget": 9
+      "not available for sale": 8,
+      "land missing or ambiguous": 2,
+      "above budget": 1
     }
   }
 }
